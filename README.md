@@ -18,6 +18,7 @@
 ## Contents
 
 - [What it does](#what-it-does)
+- [Download](#download)
 - [Requirements](#requirements)
 - [Shizuku setup](#shizuku-setup)
 - [Boost tab](#boost-tab)
@@ -45,6 +46,31 @@
 | Settings | 17 gaming tweaks, device scan, quick actions, a Canta-style debloater, private DNS, restore |
 | Support | Buy me a coffee button with an InstaPay QR |
 
+---
+
+## Download
+
+Get the latest APK from the **Releases** page of this repository (the Releases link on the right side of the repo page). Each release lists the files below. You only need **one** of them.
+
+| File | Who it is for |
+|---|---|
+| **ShizuDroid-arm64-v8a.apk** | **Recommended.** Almost every phone and tablet made in the last 8 years (64-bit ARM). If you are not sure, pick this one. |
+| **ShizuDroid-armeabi-v7a.apk** | Older phones with a 32-bit ARM processor, or devices that run a 32-bit Android build. |
+| **ShizuDroid-x86_64.apk** | 64-bit emulators (Android Studio, BlueStacks, LDPlayer and similar) and Chromebooks or tablets with an Intel or AMD processor. |
+| **ShizuDroid-x86.apk** | Older 32-bit x86 emulators and devices. Rarely needed. |
+
+**Not sure which one you have?** Install `arm64-v8a`. If Android says the app is not compatible with your device, try `armeabi-v7a`. All versions have the same features. Only the processor type is different.
+
+**How to install**
+1. Download the APK that matches your device.
+2. Open it. If Android asks, allow your browser or file manager to install unknown apps.
+3. Tap Install.
+4. Set up Shizuku (see below) and open ShizuDroid.
+
+You can install a newer version over the old one without losing your settings, as long as it comes from the same release source.
+
+---
+
 ## Requirements
 
 - Android 5.0 or newer.
@@ -54,7 +80,7 @@
 
 ## Shizuku setup
 
-1. Install Shizuku from https://shizuku.rikka.app
+1. Download and install Shizuku (v13.6.0): https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk
 2. Start Shizuku using wireless debugging or ADB.
 3. Open ShizuDroid, tap the red Setup pill in the header (or open the menu and choose Shizuku setup), then tap Allow ShizuDroid.
 
@@ -113,7 +139,7 @@ Everything degrades gracefully. When Android blocks a file or command, the tool 
 ## Settings tab
 
 ### Device scan
-Checks which tweaks your phone supports. Unsupported tweaks are greyed out.
+Checks which tweaks your phone supports. Unsupported tweaks are greyed out. If you apply tweaks before scanning, the app scans first. After a tweak is applied it is read back, and a tweak your phone ignores is undone and switched off.
 
 ### Tweaks
 Switch a tweak on to apply it right away. Switch it off to undo it.
@@ -225,7 +251,7 @@ Use at your own risk. Tap Restore (3-dot menu, Settings or Debloat) before unins
 
 ShizuDroid is free. If it helps your games run smoother, tap the **Buy me a coffee** pill in the header and scan the InstaPay QR with GCash, Maya or any bank app that supports QR Ph. You can also save the QR to your gallery. Pick 1, 3 or 5 cups for a suggested amount, or send any amount you like. Thank you.
 
-Questions, bugs or feedback: gelladomrk@gmail.com. Please include your phone model and Android version.
+Questions, bugs or feedback: gelladomrk@gmail.com. Please include your phone model and Android version. If the app crashes, open the menu, choose Last crash log, copy it and include it in your message.
 
 ## Credits and license
 
