@@ -50,7 +50,7 @@
 
 ## Download
 
-Get the latest APK from the **Releases** page of this repository (the Releases link on the right side of the repo page). Each release lists the files below. You only need **one** of them.
+Get the latest APK from the [**Releases**](https://github.com/glmrkk09/ShizuDroid/releases/latest) page. Each release lists the files below. You only need **one** of them.
 
 | File | Who it is for |
 |---|---|
